@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f6fc"><title>Sidebar UI Upgrade V2</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>SIDEBAR UI UPGRADE V2</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <section class="comparison">
+    <div class="demo">
+      <h2>BASIC SIDEBAR UI</h2>
+      <aside class="sidebar basic-sidebar" aria-label="Basic sidebar">
+        <div class="sidebar-header">
+          <div class="avatar user-avatar"><span>♟</span></div>
+          <div class="brand"><strong>SidePanel</strong><small>Welcome back!</small></div>
+          <button class="round-button basic-collapse" aria-label="Collapse basic sidebar">‹</button>
+        </div>
+        <label class="search-box">
+          <svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.5"/><path d="m16 16 5 5"/></svg>
+          <input type="search" placeholder="Search..." aria-label="Search basic sidebar">
+        </label>
+        <nav class="main-nav" aria-label="Basic navigation">
+          <button class="nav-item active" data-nav="Home"><span class="nav-icon">◆</span><span>Home</span></button>
+          <button class="nav-item" data-nav="Measure"><span class="nav-icon">▥</span><span>Measure</span></button>
+          <button class="nav-item" data-nav="Analyze"><span class="nav-icon">⌁</span><span>Analyze</span></button>
+          <button class="nav-item" data-nav="Reduce"><span class="nav-icon">↗</span><span>Reduce</span></button>
+          <button class="nav-item" data-nav="Report"><span class="nav-icon">▤</span><span>Report</span></button>
+        </nav>
+        <div class="section-heading">PROJECTS</div>
+        <div class="basic-projects">
+          <button class="plain-project">Solar rollout</button>
+          <button class="plain-project">Fleet electrifica...</button>
+          <button class="plain-project">Supplier audit</button>
+        </div>
+        <div class="pro-card basic-pro">
+          <span class="crown">♛</span><span class="pro-copy"><b>Go Pro</b><small>72% used</small></span>
+          <button class="upgrade-button">Upgrade</button>
+        </div>
+        <div class="profile-row">
+          <div class="avatar initials">DC</div><div class="profile-copy"><b>Desgin and Code</b><small>dc@example.com</small></div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="demo">
+      <h2>PREMIUM SIDEBAR UI</h2>
+      <div class="premium-layout">
+        <aside class="sidebar premium-sidebar" aria-label="Premium sidebar">
+          <div class="sidebar-header">
+            <div class="avatar premium-avatar">♙</div>
+            <div class="brand"><strong>SidePanel</strong><small>Welcome back!</small></div>
+            <button class="round-button premium-collapse" aria-label="Collapse premium sidebar">«</button>
+          </div>
+          <label class="search-box premium-search">
+            <svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.5"/><path d="m16 16 5 5"/></svg>
+            <input type="search" placeholder="Search..." aria-label="Search premium sidebar">
+            <button class="search-settings" aria-label="Search settings">⚙</button>
+          </label>
+          <nav class="main-nav premium-nav" aria-label="Premium navigation">
+            <button class="nav-item active" data-nav="Home"><span class="nav-icon">⌂</span><span>Home</span><span class="nav-chevron">›</span></button>
+            <button class="nav-item" data-nav="Measure"><span class="nav-icon">▣</span><span>Measure</span><span class="nav-chevron">›</span></button>
+            <button class="nav-item" data-nav="Analyze"><span class="nav-icon">⌁</span><span>Analyze</span><span class="nav-chevron">›</span></button>
+            <button class="nav-item" data-nav="Reduce"><span class="nav-icon">⌁</span><span>Reduce</span><span class="nav-chevron">›</span></button>
+            <button class="nav-item" data-nav="Report"><span class="nav-icon">▤</span><span>Report</span><span class="nav-chevron">›</span></button>
+          </nav>
+          <div class="project-title"><span>PROJECTS</span><i></i></div>
+          <div class="premium-projects">
+            <button class="project-item"><i class="project-dot yellow"></i><span>Solar rollout</span><b>↗</b></button>
+            <button class="project-item"><i class="project-dot green"></i><span>Fleet electrifica...</span><b>›</b></button>
+            <button class="project-item"><i class="project-dot pink"></i><span>Supplier audit</span><b>›</b></button>
+          </div>
+          <div class="pro-card premium-pro">
+            <div class="pro-crown">♛</div><span class="pro-copy"><b>Go Pro</b><small>72% used</small></span>
+            <button class="upgrade-button">Upgrade</button>
+          </div>
+          <div class="profile-row premium-profile">
+            <div class="avatar initials online">DC</div><div class="profile-copy"><b>Desgin and Code</b><small>dc@example.com</small></div>
+            <button class="profile-more" aria-label="Profile options">•••</button>
+          </div>
+        </aside>
+        <aside class="quick-rail" aria-label="Quick actions">
+          <button class="quick-action active" aria-label="Quick overview">▣</button>
+          <button class="quick-action" aria-label="Add new">＋</button>
+          <button class="quick-action" aria-label="Settings">⚙</button>
+          <button class="quick-action" aria-label="Share">⇧</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+  <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <section class="code-panels" aria-label="Readable code excerpts from the video">
+    <div class="code-panel">
+      <div class="window-bar"><i></i><i></i><i></i><span>HTML</span></div>
+      <pre><code>&lt;div class="premium-sidebar sidebar"&gt;
+  &lt;div class="sidebar-header"&gt;&lt;/div&gt;
+  &lt;div class="search-box"&gt;&lt;/div&gt;
+  &lt;nav class="main-nav"&gt;
+    &lt;span class="active-indicator"&gt;&lt;/span&gt;
+    &lt;button class="nav-item"&gt;
+      &lt;span class="nav-icon"&gt;⌂&lt;/span&gt;
+      &lt;span class="nav-title"&gt;Home&lt;/span&gt;
+    &lt;/button&gt;
+  &lt;/nav&gt;
+  &lt;div class="projects-section"&gt;
+    &lt;div class="project-list"&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class="pro-card"&gt;&lt;/div&gt;
+  &lt;div class="profile-card"&gt;&lt;/div&gt;
+  &lt;div class="floating-actions"&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+    </div>
+    <div class="code-panel">
+      <div class="window-bar"><i></i><i></i><i></i><span>CSS</span></div>
+      <pre><code>.premium-sidebar {
+  background: linear-gradient(
+    135deg, #ffffff 0%,
+    #f4f1ff 34%, #eef0ff 72%,
+    #e7e9ff 100%
+  );
+  border: 1px solid rgba(255,255,255,.75);
+  box-shadow: 0 25px 70px rgba(67, 51, 150, .18),
+    0 8px 30px rgba(0,0,0,.08);
+}
+.sidebar.is-collapsed { width: 76px; }
+.premium-sidebar .search-box {
+  background: rgba(255,255,255,.62);
+  backdrop-filter: blur(12px);
+}
+.active-indicator {
+  background: linear-gradient(100deg,
+    #7b25ff 0%, #5145e1 50%, #287fff 100%);
+}
+.sidebar.show-floating-actions .floating-actions {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0) scale(1);
+}</code></pre>
+    </div>
+    <div class="code-panel js-panel">
+      <div class="window-bar"><i></i><i></i><i></i><span>JavaScript</span></div>
+      <pre><code>sidebar.classList.toggle("is-collapsed");
+sidebar.classList.toggle("show-floating-actions");
+const isCollapsed = sidebar.classList.contains("is-collapsed");
+headerButton.setAttribute("aria-expanded", String(!isCollapsed));</code></pre>
+    </div>
+  </section>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
